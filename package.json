@@ -1,0 +1,25 @@
+{
+  "name": "image-read-rule-inject",
+  "version": "1.0.0",
+  "description": "A pi extension that injects a request-only thinking-length rule after an image read tool result.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ptkdLLL",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "image",
+    "chain-of-thought"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ]
+}
